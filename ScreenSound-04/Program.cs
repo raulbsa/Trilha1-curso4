@@ -2,39 +2,57 @@
 using System.Text.Json;
 using ScreenSound_04.Filtros;
 
+//https://guilhermeonrails.github.io/api-csharp-songs/songs.json
+//using (HttpClient client = new HttpClient())
+//{
+//    try
+//    {
+//        // métodos que terminam com Async são assíncronos
+//        // await espera a terefa ser concluída
+//        string resposta = await client.GetStringAsync("https://guilhermeonrails.github.io/api-csharp-songs/songs.json");
+//        //Console.WriteLine(resposta);
+//        var musicas = JsonSerializer.Deserialize<List<Musica>>(resposta)!; // converter o JSON em objetos manipulavéis no C# (Desserialização)
+//        //Console.WriteLine(musicas.Count);
+//        //musicas[1998].ExibirDetalhesDaMusica();
+//        //LinqFilter.FiltrarTodosOsGenerosMusicais(musicas);
+//        //LinqOrder.ExibirListaDeArtistasOrdenados(musicas);
+//        //LinqFilter.FiltrarArtistasPorGeneroMusical(musicas, "pop");
+//        //LinqFilter.FiltrarMusicasDeUmArtista(musicas, "Ariana Grande");
+
+
+//        var musicasPreferidasDoDaniel = new MusicasPreferidas("Daniel");
+//        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[1]);
+//        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[377]);
+//        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[4]);
+//        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[6]);
+//        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[1467]);
+
+//        musicasPreferidasDoDaniel.ExibirMusicasFavoritas();
+
+//        Console.WriteLine();
+//        musicasPreferidasDoDaniel.GerarArquivoJson();
+//    }
+//    catch (Exception ex)
+//    {
+//        Console.WriteLine($"Temos um problema: {ex.Message}");
+//    }
+    
+
+//}
+
 using (HttpClient client = new HttpClient())
 {
     try
     {
-        // métodos que terminam com Async são assíncronos
-        // await espera a terefa ser concluída
         string resposta = await client.GetStringAsync("https://guilhermeonrails.github.io/api-csharp-songs/songs.json");
         //Console.WriteLine(resposta);
         var musicas = JsonSerializer.Deserialize<List<Musica>>(resposta)!; // converter o JSON em objetos manipulavéis no C# (Desserialização)
-        //Console.WriteLine(musicas.Count);
-        //musicas[1998].ExibirDetalhesDaMusica();
-        //LinqFilter.FiltrarTodosOsGenerosMusicais(musicas);
-        //LinqOrder.ExibirListaDeArtistasOrdenados(musicas);
-        //LinqFilter.FiltrarArtistasPorGeneroMusical(musicas, "pop");
-        //LinqFilter.FiltrarMusicasDeUmArtista(musicas, "Ariana Grande");
-
-
-        var musicasPreferidasDoDaniel = new MusicasPreferidas("Daniel");
-        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[1]);
-        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[377]);
-        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[4]);
-        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[6]);
-        musicasPreferidasDoDaniel.AdicionarMusicasFavoritas(musicas[1467]);
-
-        musicasPreferidasDoDaniel.ExibirMusicasFavoritas();
-
-        Console.WriteLine();
-        musicasPreferidasDoDaniel.GerarArquivoJson();
+        musicas[2].ExibirDetalhesDaMusica();
     }
     catch (Exception ex)
     {
         Console.WriteLine($"Temos um problema: {ex.Message}");
     }
-    
+
 
 }

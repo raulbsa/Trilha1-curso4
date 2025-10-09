@@ -13,6 +13,8 @@ internal class Musica
     public int Duracao { get; set; }
     [JsonPropertyName("genre")]
     public string? Genero { get; set; }
+    [JsonPropertyName("key")]
+    public int Key { get; set; }
 
     public void ExibirDetalhesDaMusica()
     {
@@ -20,5 +22,30 @@ internal class Musica
         Console.WriteLine($"Música: {Nome}");
         Console.WriteLine($"Duração em segundos: {Duracao /1000}");
         Console.WriteLine($"Gênero musical: {Genero}");
+        string chave = "";
+        if (Key == 0)
+        {
+            chave = "C";
+        }
+        else if (Key == 1) {
+            chave= "C#";
+        }
+        else if (Key == 2)
+        {
+            chave = "D";
+        }
+        else if (Key == 3)
+        {
+            chave = "D#";
+        }
+        else if (Key == 4)
+        {
+            chave = "E";
+        }
+        else if (Key == 5)
+        {
+            chave = "F";
+        }
+        Console.WriteLine($"Código: {chave}");
     }
 }
