@@ -1,0 +1,15 @@
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\bin\Debug\net8.0\Atividades-curso4.exe
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\bin\Debug\net8.0\Atividades-curso4.deps.json
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\bin\Debug\net8.0\Atividades-curso4.runtimeconfig.json
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\bin\Debug\net8.0\Atividades-curso4.dll
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\bin\Debug\net8.0\Atividades-curso4.pdb
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.AssemblyInfoInputs.cache
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.AssemblyInfo.cs
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.csproj.CoreCompileInputs.cache
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.sourcelink.json
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.dll
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\refint\Atividades-curso4.dll
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.pdb
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\Atividades-curso4.genruntimeconfig.cache
+C:\Users\raul.victor\source\repos\Trilha.cs\ScreenSound-04\Atividades-curso4\obj\Debug\net8.0\ref\Atividades-curso4.dll
